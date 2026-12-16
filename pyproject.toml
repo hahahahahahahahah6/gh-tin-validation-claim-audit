@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gh-tin-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Ghana TIN documentation claims against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+gh-tin-validation-claim-audit = "gh_tin_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/gh-tin-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
